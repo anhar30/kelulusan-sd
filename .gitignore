@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# IDE / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# PHP / Temporary
+composer.lock
+vendor/
+.phpunit.result.cache
+
+# Local backup / private sql data
+# db_schema.sql tetap dicommit sebagai template, tetapi abaikan jika ada dump SQL cadangan
+*backup*.sql
+*dump*.sql
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
